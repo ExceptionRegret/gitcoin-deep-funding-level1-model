@@ -1,5 +1,8 @@
 # Gitcoin Deep Funding Level I Model
 
+[![Sponsor](https://img.shields.io/badge/Sponsor-%E2%9D%A4-ea4aaa?logo=github-sponsors)](https://github.com/sponsors/ExceptionRegret)
+
+
 Level I submission package and reproducible modeling code for the Gitcoin x Ethereum Foundation Deep Funding Contest.
 
 ## Project Scope
